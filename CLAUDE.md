@@ -88,6 +88,8 @@ message. Triple = fire on a crew message. Reactions work ONLY on frames opened w
 ## Packs and Agent Connect
 
 Full specification: `docs/PACKS.md`. Example: `packs/unc-hoops.json`.
+Planned next steps (key slot, owner Spotify apps, agent-first setup): `docs/FRAMEWORK.md`
+(a proposal, not built yet).
 
 - A **pack** is one JSON file: colours, header, box labels, data sources and up to 6
   panels for the weather box, with `when` conditions and rotation. It is **data, not
